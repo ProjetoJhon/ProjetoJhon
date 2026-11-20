@@ -28,6 +28,7 @@ I am a computer science student.
 ## Portfolio:
 
 - [SPTrilhas](https://github.com/ProjetoJhon/SPTrilhas.git)
+- [Barbearia_Edy](https://github.com/ProjetoJhon/barbearia_Edy.git)
  <!-- GIF -->
 <p align="left">
   <img src="https://github.com/ProjetoJhon/ProjetoJhon/blob/23be04c00c9ce9bc2cee14946e372ce07fd3fb87/git-img.gif" width="800" alt="Descrição do GIF">
