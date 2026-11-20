@@ -40,7 +40,7 @@ I am a computer science student.
   <div style="flex-basis: 48%;">
     <h3>Programming Languages</h3>
     
-[![My Skills](https://skillicons.dev/icons?i=java,html,css,js)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,html,css,js,ts,py)](https://skillicons.dev)
     
   </div>
   
